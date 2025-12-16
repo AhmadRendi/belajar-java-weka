@@ -1,0 +1,18 @@
+@relation loan_eligibility
+
+@attribute umur numeric
+@attribute gaji numeric
+@attribute lama_kerja numeric
+@attribute status {layak,tidak_layak}
+
+@data
+25,5,1,tidak_layak
+30,8,3,layak
+35,10,5,layak
+22,4,0,tidak_layak
+40,15,10,layak
+28,6,2,tidak_layak
+45,20,15,layak
+33,9,4,layak
+24,5,1,tidak_layak
+38,12,7,layak
